@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "becawork",
+  "name": "BecaWork",
+  "environment": "test",
+  "web": {
+    "baseUrlEnv": "BASE_URL",
+    "allowedHosts": [
+      "workflow.vntts.vn"
+    ],
+    "browserProject": "chromium"
+  },
+  "database": {
+    "enabled": false,
+    "provider": "postgresql",
+    "connectionEnv": "DATABASE_URL",
+    "allowedHosts": [],
+    "accessMode": "disabled",
+    "allowedOperations": [],
+    "allowedSchemas": [],
+    "allowedTables": []
+  },
+  "dataPolicy": {
+    "mutation": "read-only",
+    "cleanupRequired": true
+  },
+  "execution": {
+    "headed": true,
+    "workers": 1,
+    "stableRuns": 2,
+    "maxAutoFixAttempts": 5
+  },
+  "jevAi": {
+    "enabled": true,
+    "model": "jev-latest",
+    "smartOracle": true,
+    "failureRca": true
+  }
+}

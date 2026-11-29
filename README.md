@@ -473,3 +473,7 @@ Nếu bạn muốn, bước tiếp theo mình có thể sửa thêm workflow đ�
 ```yaml
 runs-on: [self-hosted, windows, x64, internal-network]
 ```
+
+## Framework Playwright
+
+Framework hiện tại được tích hợp trong thư mục framework. Xem [hướng dẫn CI/CD Playwright](docs/PLAYWRIGHT_CICD.md) để chạy kiểm tra tự động và các suite UI/API trên runner nội bộ.

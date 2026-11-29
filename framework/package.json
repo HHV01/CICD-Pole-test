@@ -1,0 +1,32 @@
+{
+  "name": "automation-framework",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "project:test": "node scripts/project-test.mjs",
+    "project:test:stable": "node scripts/project-test.mjs --stable",
+    "test:pw": "playwright test",
+    "test:list": "playwright test --list",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:debug": "playwright test --headed --workers=1",
+    "test:stable": "playwright test --headed --workers=1 --repeat-each=2",
+    "lint": "tsc --noEmit",
+    "report:excel": "python scripts/export_excel_report.py",
+    "report:html": "playwright show-report artifacts/html-report",
+    "verify": "npm run lint && npm run test:list",
+    "test:iot": "playwright test --project=iot --workers=1",
+    "test:iot:offline": "playwright test --project=iot-offline --workers=1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongodb": "^6.22.0",
+    "mqtt": "^5.16.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^22.14.0",
+    "typescript": "~5.8.2"
+  }
+}

@@ -1,0 +1,575 @@
+[
+  {
+    "gateway": "GatewayDbElectricJelly1",
+    "topic": "SmartFactory/Orion_IoTDbElectricJelly1/acc",
+    "payload": {
+      "ID_Gateway": "GatewayDbElectricJelly1",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM01DbElectricJelly",
+              "Reading_Device": {
+                "ActiveEnergy": 1789492.11,
+                "ReActiveEnergy": 690261.37,
+                "ApparentEnergy": 1917871.26
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayDbElectricJelly234",
+    "topic": "SmartFactory/Orion_IoTDbElectricJelly234/acc",
+    "payload": {
+      "ID_Gateway": "GatewayDbElectricJelly234",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM02DbElectricJelly",
+              "Reading_Device": {
+                "ActiveEnergy": 1814552.64,
+                "ReActiveEnergy": 701256.56,
+                "ApparentEnergy": 1945155.73
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            },
+            {
+              "ID_Device": "PM03DbElectricJelly",
+              "Reading_Device": {
+                "ActiveEnergy": 1820052.3,
+                "ReActiveEnergy": 705928.72,
+                "ApparentEnergy": 1951804.18
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            },
+            {
+              "ID_Device": "PM04DbElectricJelly",
+              "Reading_Device": {
+                "ActiveEnergy": 1837828.51,
+                "ReActiveEnergy": 712074.13,
+                "ApparentEnergy": 1970084.64
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayDbRC0102",
+    "topic": "SmartFactory/Orion_IoTDbRC0102/acc",
+    "payload": {
+      "ID_Gateway": "GatewayDbRC0102",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM01DbRC",
+              "Reading_Device": {
+                "ActiveEnergy": 36.9,
+                "ReActiveEnergy": 36.9,
+                "ApparentEnergy": 36.9
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            },
+            {
+              "ID_Device": "PM01LpRC",
+              "Reading_Device": {
+                "ActiveEnergy": 29.52,
+                "ReActiveEnergy": 29.52,
+                "ApparentEnergy": 29.52
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            },
+            {
+              "ID_Device": "PM02DbRC",
+              "Reading_Device": {
+                "ActiveEnergy": 45.51,
+                "ReActiveEnergy": 45.51,
+                "ApparentEnergy": 45.51
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            },
+            {
+              "ID_Device": "PM01LpSnack",
+              "Reading_Device": {
+                "ActiveEnergy": 49.2,
+                "ReActiveEnergy": 49.2,
+                "ApparentEnergy": 49.2
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayDbSnack01",
+    "topic": "SmartFactory/Orion_IoTDbSnack01/acc",
+    "payload": {
+      "ID_Gateway": "GatewayDbSnack01",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM01DbSnack",
+              "Reading_Device": {
+                "ActiveEnergy": 1728916.11,
+                "ReActiveEnergy": 961029.64,
+                "ApparentEnergy": 2079739.46
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            },
+            {
+              "ID_Device": "PM02DbPC",
+              "Reading_Device": {
+                "ActiveEnergy": 340045.52,
+                "ReActiveEnergy": 170045.53,
+                "ApparentEnergy": 401045.54
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayDbSnack03",
+    "topic": "SmartFactory/Orion_IoTDbSnack03/acc",
+    "payload": {
+      "ID_Gateway": "GatewayDbSnack03",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM03DbSnack",
+              "Reading_Device": {
+                "ActiveEnergy": 329840.38,
+                "ReActiveEnergy": 165258.69,
+                "ApparentEnergy": 390119.06
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayGasFactory01",
+    "topic": "SmartFactory/Orion_IoTGasFactory01/acc",
+    "payload": {
+      "ID_Gateway": "GatewayGasFactory01",
+      "Data_Gateway": [
+        {
+          "Topic": "Gas",
+          "Data_Devices": [
+            {
+              "ID_Device": "GM01GasFactory",
+              "Reading_Device": {
+                "FlowTotal": 277181.57
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "GAS_METER"
+            },
+            {
+              "ID_Device": "GM02GasFactory",
+              "Reading_Device": {
+                "FlowTotal": 276565.29
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "GAS_METER"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayMSB01",
+    "topic": "SmartFactory/Orion_IoTMSB01/acc",
+    "payload": {
+      "ID_Gateway": "GatewayMSB01",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM01MSB",
+              "Reading_Device": {
+                "ActiveEnergy": 1728907.5,
+                "ReActiveEnergy": 961021.03,
+                "ApparentEnergy": 2079730.85
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayMSB02",
+    "topic": "SmartFactory/Orion_IoTMSB02/acc",
+    "payload": {
+      "ID_Gateway": "GatewayMSB02",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM02MSB",
+              "Reading_Device": {
+                "ActiveEnergy": 1728914.88,
+                "ReActiveEnergy": 961028.41,
+                "ApparentEnergy": 2079738.23
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayMSB03",
+    "topic": "SmartFactory/Orion_IoTMSB03/acc",
+    "payload": {
+      "ID_Gateway": "GatewayMSB03",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM03MSB",
+              "Reading_Device": {
+                "ActiveEnergy": 1740162.78,
+                "ReActiveEnergy": 962337.64,
+                "ApparentEnergy": 2090492.02
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewaySnack02",
+    "topic": "SmartFactory/Orion_IoTSnack02/acc",
+    "payload": {
+      "ID_Gateway": "GatewaySnack02",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM01DbLogisticsRC",
+              "Reading_Device": {
+                "ActiveEnergy": 340031.99,
+                "ReActiveEnergy": 170032.0,
+                "ApparentEnergy": 401032.01
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM01DbPC",
+              "Reading_Device": {
+                "ActiveEnergy": 340039.37,
+                "ReActiveEnergy": 170039.38,
+                "ApparentEnergy": 401039.39
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM01DbSnackRC",
+              "Reading_Device": {
+                "ActiveEnergy": 340039.37,
+                "ReActiveEnergy": 170039.38,
+                "ApparentEnergy": 401039.39
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM02DbSnackRC",
+              "Reading_Device": {
+                "ActiveEnergy": 340039.37,
+                "ReActiveEnergy": 170039.38,
+                "ApparentEnergy": 401039.39
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM03DbSnackRC",
+              "Reading_Device": {
+                "ActiveEnergy": 340039.37,
+                "ReActiveEnergy": 170039.38,
+                "ApparentEnergy": 401039.39
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM04DbSnackRC",
+              "Reading_Device": {
+                "ActiveEnergy": 340039.37,
+                "ReActiveEnergy": 170039.38,
+                "ApparentEnergy": 401039.39
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM01DbSolarRC",
+              "Reading_Device": {
+                "ActiveEnergy": 330865.65,
+                "ReActiveEnergy": 165016.17,
+                "ApparentEnergy": 389996.61
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM02DbSolarRC",
+              "Reading_Device": {
+                "ActiveEnergy": 329863.46,
+                "ReActiveEnergy": 164913.16,
+                "ApparentEnergy": 389468.36
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            },
+            {
+              "ID_Device": "PM03LpSnack",
+              "Reading_Device": {
+                "ActiveEnergy": 275160.11,
+                "ReActiveEnergy": 137350.0,
+                "ApparentEnergy": 325059.69
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewaySnack03",
+    "topic": "SmartFactory/Orion_IoTSnack03/acc",
+    "payload": {
+      "ID_Gateway": "GatewaySnack03",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM02LpSnack",
+              "Reading_Device": {
+                "ActiveEnergy": 330228.07,
+                "ReActiveEnergy": 165599.7,
+                "ApparentEnergy": 391034.38
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewaySolar01_WaterFactory01",
+    "topic": "SmartFactory/Orion_IoTSolar01_WaterFactory01/acc",
+    "payload": {
+      "ID_Gateway": "GatewaySolar01_WaterFactory01",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM01Solar",
+              "Reading_Device": {
+                "ActiveEnergy": 985454.66,
+                "ReActiveEnergy": 320178.43,
+                "ApparentEnergy": 1036153.97
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2130"
+            }
+          ]
+        },
+        {
+          "Topic": "Water",
+          "Data_Devices": [
+            {
+              "ID_Device": "WM01WaterFactory",
+              "Reading_Device": {
+                "FlowTotal": 245159.71
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "WATER_METER"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayWaterFactory02",
+    "topic": "SmartFactory/Orion_IoTWaterFactory02/acc",
+    "payload": {
+      "ID_Gateway": "GatewayWaterFactory02",
+      "Data_Gateway": [
+        {
+          "Topic": "Water",
+          "Data_Devices": [
+            {
+              "ID_Device": "WM02WaterFactory",
+              "Reading_Device": {
+                "FlowTotal": 246907.81
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "WATER_METER"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  },
+  {
+    "gateway": "GatewayWaterGasRC0102_ElectricSnack02",
+    "topic": "SmartFactory/Orion_IoTWaterGasRC0102_ElectricSnack02/acc",
+    "payload": {
+      "ID_Gateway": "GatewayWaterGasRC0102_ElectricSnack02",
+      "Data_Gateway": [
+        {
+          "Topic": "Electricity",
+          "Data_Devices": [
+            {
+              "ID_Device": "PM02DbSnack",
+              "Reading_Device": {
+                "ActiveEnergy": 387933.08,
+                "ReActiveEnergy": 194068.4,
+                "ApparentEnergy": 456780.48
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "PM2100"
+            }
+          ]
+        },
+        {
+          "Topic": "Gas",
+          "Data_Devices": [
+            {
+              "ID_Device": "GM01GasPC",
+              "Reading_Device": {
+                "FlowTotal": 340023.38
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "GTE-LUGB-MM2"
+            },
+            {
+              "ID_Device": "GM01GasRC",
+              "Reading_Device": {
+                "FlowTotal": 387722.45
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "GTE-LUGB-MM2"
+            },
+            {
+              "ID_Device": "GM02GasRC",
+              "Reading_Device": {
+                "FlowTotal": 388172.41
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "GTE-LUGB-MM2"
+            }
+          ]
+        },
+        {
+          "Topic": "Water",
+          "Data_Devices": [
+            {
+              "ID_Device": "WM01WaterPC",
+              "Reading_Device": {
+                "FlowTotal": 330579.04
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "EPD34"
+            },
+            {
+              "ID_Device": "WM01WaterRC",
+              "Reading_Device": {
+                "FlowTotal": 387129.83
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "EPD34"
+            },
+            {
+              "ID_Device": "WM02WaterRC",
+              "Reading_Device": {
+                "FlowTotal": 387546.08
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "EPD34"
+            },
+            {
+              "ID_Device": "WM03WaterRC",
+              "Reading_Device": {
+                "FlowTotal": 23.37
+              },
+              "Timestamp_Device": 0,
+              "Type_Device": "EPD34"
+            }
+          ]
+        }
+      ],
+      "Timestamp_Gateway": 0
+    }
+  }
+]

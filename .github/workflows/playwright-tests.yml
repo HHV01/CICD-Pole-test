@@ -1,0 +1,102 @@
+name: Playwright framework
+
+on:
+  push:
+    paths:
+      - 'framework/**'
+      - '.github/workflows/playwright-tests.yml'
+  pull_request:
+    paths:
+      - 'framework/**'
+      - '.github/workflows/playwright-tests.yml'
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: Suite cần chạy trên Windows runner nội bộ
+        type: choice
+        required: true
+        default: verify-only
+        options:
+          - verify-only
+          - becawork-ui
+          - jev-api
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: framework
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: framework/package-lock.json
+      - run: npm ci
+      - run: npm run verify
+      - name: Run offline tests
+        run: npm run test:iot:offline
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-offline-${{ github.run_id }}
+          path: framework/artifacts/
+          retention-days: 7
+
+  live-tests:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && inputs.suite != 'verify-only'
+    runs-on: [self-hosted, windows, x64]
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: framework
+    env:
+      CI: 'true'
+      HEADED: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: framework/package-lock.json
+      - run: npm.cmd ci
+      - name: Configure test environment
+        env:
+          FRAMEWORK_ENV: ${{ secrets.FRAMEWORK_ENV }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:FRAMEWORK_ENV)) {
+            throw 'Set repository secret FRAMEWORK_ENV before running live tests.'
+          }
+          [IO.File]::WriteAllText((Join-Path (Get-Location) 'project/.env'), $env:FRAMEWORK_ENV)
+      - name: Install Chromium
+        if: inputs.suite == 'becawork-ui'
+        run: npm.cmd exec -- playwright install chromium
+      - name: Run BecaWork UI
+        if: inputs.suite == 'becawork-ui'
+        run: npm.cmd run test:pw -- tests/ui/becawork --project=chromium --workers=1
+      - name: Run Jev API
+        if: inputs.suite == 'jev-api'
+        run: npm.cmd run test:pw -- tests/api/jev --project=chromium --workers=1
+      - name: Remove local credentials
+        if: always()
+        run: |
+          if (Test-Path -LiteralPath 'project/.env') {
+            Remove-Item -LiteralPath 'project/.env' -Force
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-live-${{ inputs.suite }}-${{ github.run_id }}
+          path: |
+            framework/artifacts/html-report/
+            framework/artifacts/test-results/
+          retention-days: 7
