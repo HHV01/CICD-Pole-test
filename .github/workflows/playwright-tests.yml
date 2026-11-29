@@ -20,6 +20,13 @@ on:
           - verify-only
           - becawork-ui
           - jev-api
+      becawork_scope:
+        description: Phạm vi BecaWork UI
+        type: choice
+        default: all
+        options:
+          - all
+          - previous-pass
 
 permissions:
   contents: read
@@ -82,7 +89,9 @@ jobs:
         run: npm.cmd exec -- playwright install chromium
       - name: Run BecaWork UI
         if: inputs.suite == 'becawork-ui'
-        run: npm.cmd run test:pw -- tests/ui/becawork --project=chromium --workers=1
+        env:
+          BECAWORK_SCOPE: ${{ inputs.becawork_scope }}
+        run: node scripts/run-becawork-ci.mjs
       - name: Run Jev API
         if: inputs.suite == 'jev-api'
         run: npm.cmd run test:pw -- tests/api/jev --project=chromium --workers=1

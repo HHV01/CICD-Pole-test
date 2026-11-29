@@ -21,3 +21,8 @@ Các ca UI chạy headless trên CI với một worker. Bộ suite được ch�
 Workflow tự động không cần secret. Test live cần chọn chạy thủ công. Workflow Newman, collection và các secrets `POLE_BASE_URL`, `POLE_TOKEN` giữ nguyên cách sử dụng.
 
 Mẫu Excel thống nhất và hướng dẫn sử dụng nằm trong `framework/docs/`. Workflow này hiện xuất report Playwright và evidence. Bước tổng hợp kết quả Excel cần dùng công cụ xuất phù hợp với bộ testcase của dự án.
+
+## Chạy lại các ca đã PASS
+
+Chọn suite becawork-ui và becawork_scope là previous-pass. Phạm vi này gồm đúng 164 mã đã PASS ở lượt 46228240793. 29 ca FAIL và 58 ca SKIPPED được loại khỏi lượt chạy này. Kết quả chỉ phản ánh tập ca đã chọn. Chọn all để chạy lại toàn bộ suite.
+
