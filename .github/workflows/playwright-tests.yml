@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       suite:
-        description: Suite cần chạy trên Windows runner nội bộ
+        description: Suite cần chạy
         type: choice
         required: true
         default: verify-only
@@ -52,7 +52,7 @@ jobs:
   live-tests:
     needs: verify
     if: github.event_name == 'workflow_dispatch' && inputs.suite != 'verify-only'
-    runs-on: [self-hosted, windows, x64]
+    runs-on: ${{ inputs.suite == 'becawork-ui' && 'windows-latest' || fromJSON('["self-hosted", "windows", "x64"]') }}
     timeout-minutes: 60
     defaults:
       run:

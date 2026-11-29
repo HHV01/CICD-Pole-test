@@ -10,7 +10,7 @@ Test offline dùng loopback MQTT và dữ liệu mẫu. Kết quả được đ�
 
 ## Chạy test ứng dụng nội bộ
 
-1. Đảm bảo runner Windows có các nhãn `self-hosted`, `windows`, `x64`, PowerShell 7 (`pwsh`), Node.js 22 và kết nối mạng tới ứng dụng.
+1. BecaWork UI dùng runner `windows-latest` của GitHub. Jev API dùng runner nội bộ có các nhãn `self-hosted`, `windows`, `x64` và PowerShell 7 (`pwsh`). Runner phải kết nối được tới ứng dụng.
 2. Trong GitHub Settings → Secrets and variables → Actions, tạo repository secret **FRAMEWORK_ENV**. Nội dung theo `framework/project/.env.example`, gồm URL và tài khoản test của dự án.
 3. Với BecaWork UI, cung cấp `BASE_URL`, `TEST_USERNAME`, `TEST_PASSWORD` và các URL module cần dùng. Với Jev API, cung cấp `JEV_API_BASE_URL`, `TYPESAFE_API_KEY` hoặc `JEV_API_KEY`, và `JEV_MODEL`.
 4. Mở Actions → Playwright framework → Run workflow. Chọn nhánh có workflow và chọn `becawork-ui` hoặc `jev-api`. Lựa chọn `verify-only` chỉ chạy kiểm tra và test offline.
@@ -18,6 +18,6 @@ Test offline dùng loopback MQTT và dữ liệu mẫu. Kết quả được đ�
 
 Các ca UI chạy headless trên CI với một worker. Bộ suite được chọn chạy đầy đủ, có thể tạo dữ liệu theo nghiệp vụ của từng ca. Dùng tài khoản và môi trường kiểm thử phù hợp.
 
-Workflow tự động không cần secret. Test live dùng runner nội bộ giống Newman và cần chọn chạy thủ công. Workflow Newman, collection và các secrets `POLE_BASE_URL`, `POLE_TOKEN` giữ nguyên cách sử dụng.
+Workflow tự động không cần secret. Test live cần chọn chạy thủ công. Workflow Newman, collection và các secrets `POLE_BASE_URL`, `POLE_TOKEN` giữ nguyên cách sử dụng.
 
 Mẫu Excel thống nhất và hướng dẫn sử dụng nằm trong `framework/docs/`. Workflow này hiện xuất report Playwright và evidence. Bước tổng hợp kết quả Excel cần dùng công cụ xuất phù hợp với bộ testcase của dự án.
